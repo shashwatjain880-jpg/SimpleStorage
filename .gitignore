@@ -1,0 +1,49 @@
+# Hardhat files
+artifacts/
+cache/
+coverage/
+.coverage_artifacts/
+.coverage_contracts/
+
+# dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS specific
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+
+# Hardhat specific
+hardhat.config.backup.js
+
+# Gas reports
+gas-report.txt
+
+# Typechain generated files
+typechain/
+typechain-types/
